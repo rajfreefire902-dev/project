@@ -1,0 +1,26 @@
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 30px;
+  background:#020617;
+  border-bottom:1px solid #1e293b;
+}
+
+.navbar h2{
+  color:#38bdf8;
+}
+
+.nav-links{
+  display:flex;
+  gap:20px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}

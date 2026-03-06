@@ -1,0 +1,32 @@
+.score-card{
+  background:#020617;
+  padding:30px;
+  border-radius:12px;
+  border:1px solid #1e293b;
+  width:500px;
+  margin:40px auto;
+  text-align:center;
+}
+
+.score-card h2{
+  font-size:28px;
+  margin-bottom:20px;
+  color:#38bdf8;
+}
+
+.score-value{
+  font-size:40px;
+  font-weight:bold;
+  margin-bottom:20px;
+  color:#22c55e;
+}
+
+.feedback{
+  font-size:18px;
+  color:#cbd5f5;
+  margin-bottom:20px;
+}
+
+.score-card button{
+  margin-top:15px;
+}
